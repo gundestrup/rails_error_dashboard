@@ -85,7 +85,7 @@ jobs:
       # No bundler-cache anywhere in this workflow: what runs here is installed
       # fresh from RubyGems, never restored from a cache other workflows write.
       - name: Set up Ruby
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
+        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
         with:
           ruby-version: ruby-3.4.12
           bundler-cache: false
@@ -142,7 +142,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Ruby
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
+        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
         with:
           ruby-version: ruby-3.4.12
           bundler-cache: false
